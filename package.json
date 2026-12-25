@@ -1,7 +1,7 @@
 {
-  "name": "react-example",
+  "name": "recontrate",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0",
@@ -12,7 +12,7 @@
     "seed:demo": "tsx scripts/seed-demo.ts",
     "backup:full": "tsx scripts/backup-full-database.ts",
     "cleanup:production": "tsx scripts/cleanup-production.ts",
-    "test": "tsx --test --test-concurrency=1 src/services/phase1AuthAndRls.test.ts src/services/phase2MarketplaceE2E.test.ts src/services/phase3GoLiveReadiness.test.ts src/services/phase3LegalCompliance.test.ts src/db/plansSeed.test.ts src/services/billingProvider.test.ts src/services/subscriptionLifecycle.test.ts src/services/opportunityLimit.test.ts src/services/adAndMetrics.test.ts src/utils/marketplaceRules.test.ts src/server/neonServices.test.ts",
+    "test": "tsx --test --test-concurrency=1 src/services/phase1AuthAndRls.test.ts src/services/phase2MarketplaceE2E.test.ts src/services/phase3GoLiveReadiness.test.ts src/services/phase3LegalCompliance.test.ts src/db/plansSeed.test.ts src/services/billingProvider.test.ts src/services/subscriptionLifecycle.test.ts src/services/opportunityLimit.test.ts src/services/adAndMetrics.test.ts src/utils/marketplaceRules.test.ts src/server/neonServices.test.ts src/services/checkoutAndWebhookE2E.test.ts src/services/demoRouteAndMode.test.ts src/services/launchOfferAdminAndNotices.test.ts src/services/launchOfferCampaign.test.ts src/services/phase1CleanupPrep.test.ts src/services/plansPricingPhase1.test.ts src/services/providerReferralRules.test.ts src/services/pwaMobileLogin.test.ts src/services/specialtiesTaxonomy.test.ts src/services/taxonomyInitialSeed.test.ts",
     "preview": "vite preview",
     "clean": "rm -rf dist server.js",
     "lint": "tsc --noEmit"
