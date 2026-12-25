@@ -1,3 +1,3 @@
-# Recontrate — Authorized Digital Sellers (ads.txt)
-# Substitua pub-0000000000000000 pelo seu ID de editor do Google AdSense
-google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+# Recontrate — ads.txt
+# Nenhum vendedor de anúncios autorizado ainda. Quando a conta AdSense existir,
+# adicionar aqui a linha oficial gerada pelo Google (google.com, pub-XXXX, DIRECT, f08c47fec0942fa0).
